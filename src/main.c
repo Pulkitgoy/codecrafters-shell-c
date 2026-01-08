@@ -6,7 +6,7 @@ int main(int argc, char *argv[]) {
   setbuf(stdout, NULL);
 
   // TODO: Uncomment the code below to pass the first stage
-  printf("$ ");
+  printf("$ invalid_command_1");
   // char command[256];
   // if(fgets(command, sizeof(command), stdin))
   // {
